@@ -1,142 +1,182 @@
 [
   {
     "id": 1,
-    "name": "Alice Johnson",
-    "solution": "Commerce",
-    "subSolution": "Spartacus",
-    "skills": ["React", "JavaScript", "Frontend"]
+    "name": "Ananya Sharma",
+    "role": "ABAP Consultant",
+    "solution": "S/4HANA",
+    "subSolution": "Finance",
+    "skills": ["ABAP", "CDS Views", "OData"],
+    "subSkills": ["Reports", "BAPIs", "AMDP"]
   },
   {
     "id": 2,
-    "name": "Bob Smith",
+    "name": "Rohit Mehta",
+    "role": "BTP Developer",
     "solution": "BTP",
     "subSolution": "CAP",
-    "skills": ["Node.js", "Express", "MongoDB"]
+    "skills": ["CAP", "Node.js", "OData"],
+    "subSkills": ["CDS", "Service Layer", "Fiori Elements"]
   },
   {
     "id": 3,
-    "name": "Charlie Brown",
-    "solution": "SuccessFactors",
-    "subSolution": "Employee Central",
-    "skills": ["Java", "Spring Boot"]
+    "name": "Sneha Kapoor",
+    "role": "Fiori/UI5 Developer",
+    "solution": "S/4HANA",
+    "subSolution": "Fiori",
+    "skills": ["SAPUI5", "Fiori", "OData"],
+    "subSkills": ["Launchpad", "Smart Controls", "Freestyle Apps"]
   },
   {
     "id": 4,
-    "name": "David Williams",
-    "solution": "S/4 HANA",
-    "subSolution": "Finance",
-    "skills": ["ABAP", "SAPUI5"]
+    "name": "Karan Gupta",
+    "role": "Fiori Admin",
+    "solution": "BTP",
+    "subSolution": "Launchpad Service",
+    "skills": ["Fiori", "Launchpad", "IAS/IPS"],
+    "subSkills": ["XSUAA", "Roles/Catalogs", "Tiles/Targets"]
   },
   {
     "id": 5,
-    "name": "Eva Green",
-    "solution": "Commerce",
-    "subSolution": "Hybris",
-    "skills": ["Java", "Microservices"]
+    "name": "Ishita Nair",
+    "role": "HANA Modeler",
+    "solution": "S/4HANA",
+    "subSolution": "HANA",
+    "skills": ["SAP HANA", "SQLScript", "Calculation Views"],
+    "subSkills": ["Modeling", "Performance Tuning", "Data Provisioning"]
   },
   {
     "id": 6,
-    "name": "Frank Miller",
+    "name": "Arjun Verma",
+    "role": "BTP Developer",
     "solution": "BTP",
     "subSolution": "Workflow",
-    "skills": ["Cloud Foundry", "Kubernetes"]
+    "skills": ["Workflow", "Business Rules", "Cloud SDK"],
+    "subSkills": ["Process Flexibility", "Inboxes", "Destinations"]
   },
   {
     "id": 7,
-    "name": "Grace Lee",
-    "solution": "Analytics",
-    "subSolution": "SAC",
-    "skills": ["Analytics", "Data Visualization"]
+    "name": "Priya Singh",
+    "role": "CAP Developer",
+    "solution": "BTP",
+    "subSolution": "CAP",
+    "skills": ["CAP", "Java", "HANA"],
+    "subSkills": ["Entities", "Repositories", "MTA"]
   },
   {
     "id": 8,
-    "name": "Hannah Scott",
-    "solution": "S/4 HANA",
-    "subSolution": "MM",
-    "skills": ["Supply Chain", "Logistics"]
+    "name": "Rajat Malhotra",
+    "role": "Integration Consultant",
+    "solution": "BTP",
+    "subSolution": "Integration Suite",
+    "skills": ["iFlows", "API Management", "Cloud Connector"],
+    "subSkills": ["Adapters", "Groovy", "Policies"]
   },
   {
     "id": 9,
-    "name": "Ian Thomas",
-    "solution": "Commerce",
-    "subSolution": "Spartacus",
-    "skills": ["React", "TypeScript"]
+    "name": "Simran Kaur",
+    "role": "SAC Consultant",
+    "solution": "Analytics",
+    "subSolution": "SAP Analytics Cloud",
+    "skills": ["SAC", "Story Building", "Planning"],
+    "subSkills": ["Data Models", "Analytics Designer", "Forecasting"]
   },
   {
     "id": 10,
-    "name": "Jane Foster",
+    "name": "Amit Yadav",
+    "role": "Integration Architect",
     "solution": "BTP",
     "subSolution": "Integration Suite",
-    "skills": ["API", "iFlows"]
+    "skills": ["Integration", "iFlows", "APIM"],
+    "subSkills": ["Best Practices", "CI/CD", "Monitoring"]
   },
   {
     "id": 11,
-    "name": "Kevin Harris",
-    "solution": "SuccessFactors",
-    "subSolution": "Recruitment",
-    "skills": ["HR", "Talent Management"]
+    "name": "Neha Agarwal",
+    "role": "Analytics Engineer",
+    "solution": "Analytics",
+    "subSolution": "BW/4HANA",
+    "skills": ["BW", "ETL", "HANA"],
+    "subSkills": ["Data Flow", "Composite Providers", "ADSOs"]
   },
   {
     "id": 12,
-    "name": "Laura Adams",
+    "name": "Manish Kumar",
+    "role": "SAC Planner",
     "solution": "Analytics",
-    "subSolution": "DataSphere",
-    "skills": ["SQL", "ETL"]
+    "subSolution": "SAP Analytics Cloud",
+    "skills": ["Planning", "SAC", "Analytics"],
+    "subSkills": ["Allocations", "Currency Conversion", "Versioning"]
   },
   {
     "id": 13,
-    "name": "Mike Turner",
-    "solution": "S/4 HANA",
-    "subSolution": "SD",
-    "skills": ["Sales", "CRM"]
+    "name": "Divya Joshi",
+    "role": "BTP Workflow Dev",
+    "solution": "BTP",
+    "subSolution": "Workflow",
+    "skills": ["Workflow", "UI5", "Business Rules"],
+    "subSkills": ["My Inbox", "Destinations", "Substitutions"]
   },
   {
     "id": 14,
-    "name": "Nina Brooks",
+    "name": "Akash Tiwari",
+    "role": "BTP Security",
     "solution": "BTP",
-    "subSolution": "CAP",
-    "skills": ["Node.js", "GraphQL"]
+    "subSolution": "Security",
+    "skills": ["XSUAA", "IAS", "SAML"],
+    "subSkills": ["OAuth2", "JWT", "Trust Config"]
   },
   {
     "id": 15,
-    "name": "Oliver King",
-    "solution": "Commerce",
-    "subSolution": "Hybris",
-    "skills": ["Java", "Spring"]
+    "name": "Riya Patel",
+    "role": "ABAP on HANA",
+    "solution": "S/4HANA",
+    "subSolution": "Logistics",
+    "skills": ["ABAP on HANA", "CDS Views", "AMDP"],
+    "subSkills": ["MM", "SD", "Data Dictionary"]
   },
   {
     "id": 16,
-    "name": "Paula White",
-    "solution": "SuccessFactors",
-    "subSolution": "LMS",
-    "skills": ["Learning Systems", "Training"]
+    "name": "Nikhil Chauhan",
+    "role": "HANA Developer",
+    "solution": "S/4HANA",
+    "subSolution": "HANA",
+    "skills": ["SQLScript", "HANA", "Performance"],
+    "subSkills": ["Procedures", "Functions", "Optimize Joins"]
   },
   {
     "id": 17,
-    "name": "Quinn Baker",
-    "solution": "Analytics",
-    "subSolution": "SAC",
-    "skills": ["PowerBI", "Tableau"]
+    "name": "Meera Desai",
+    "role": "Fiori/UI5 Dev",
+    "solution": "S/4HANA",
+    "subSolution": "Fiori",
+    "skills": ["UI5", "Fiori Elements", "OData"],
+    "subSkills": ["Smart Tables", "Annotations", "Launchpad"]
   },
   {
     "id": 18,
-    "name": "Rachel Evans",
-    "solution": "BTP",
-    "subSolution": "Workflow",
-    "skills": ["Cloud Integration", "DevOps"]
+    "name": "Varun Joshi",
+    "role": "Spartacus FE",
+    "solution": "Commerce",
+    "subSolution": "Spartacus",
+    "skills": ["Spartacus", "Angular", "Hybris"],
+    "subSkills": ["SSR", "CMS Components", "State Mgmt"]
   },
   {
     "id": 19,
-    "name": "Sam Wilson",
-    "solution": "S/4 HANA",
-    "subSolution": "Finance",
-    "skills": ["Accounting", "Treasury"]
+    "name": "Pooja Reddy",
+    "role": "Hybris Backend",
+    "solution": "Commerce",
+    "subSolution": "Hybris",
+    "skills": ["Hybris", "Java", "Spring"],
+    "subSkills": ["Impex", "Backoffice", "Extensions"]
   },
   {
     "id": 20,
-    "name": "Tina Hall",
-    "solution": "Commerce",
-    "subSolution": "Spartacus",
-    "skills": ["React", "Redux"]
+    "name": "Aditya Rao",
+    "role": "Integration Engineer",
+    "solution": "BTP",
+    "subSolution": "Integration Suite",
+    "skills": ["iFlows", "Cloud Connector", "APIM"],
+    "subSkills": ["Policies", "Mappings", "Adapters"]
   }
 ]

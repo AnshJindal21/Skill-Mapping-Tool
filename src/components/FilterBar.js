@@ -1,4 +1,5 @@
 import React from "react";
+import Select from "react-select";
 
 export default function FilterBar({
   searchTerm, setSearchTerm,
@@ -6,37 +7,39 @@ export default function FilterBar({
   skillFilter, setSkillFilter,
   solutions, skills
 }) {
+  const solutionOptions = solutions.map(opt => ({ value: opt, label: opt }));
+  const skillOptions = skills.map(opt => ({ value: opt, label: opt }));
+
   return (
-    <div className="filters">
+    <div className="filters" style={{ display: "flex", gap: "1rem", alignItems: "center" }}>
       <input
         type="text"
-        placeholder="Search by skill or sub-skill…"
+        placeholder="Search by name,skill, sub-skill, solution, or sub-solution…"
         value={searchTerm}
         onChange={e => setSearchTerm(e.target.value)}
-        aria-label="Search by skill or sub-skill"
+        aria-label="Search"
+        style={{ flex: 1 }}
       />
 
-      <select
-        value={solutionFilter}
-        onChange={e => setSolutionFilter(e.target.value)}
-        aria-label="Filter by solution"
-      >
-        <option value="">All Solutions</option>
-        {solutions.map(opt => (
-          <option key={opt} value={opt}>{opt}</option>
-        ))}
-      </select>
+      <Select
+        isMulti
+        isSearchable
+        options={solutionOptions}
+        value={solutionOptions.filter(opt => solutionFilter.includes(opt.value))}
+        onChange={selected => setSolutionFilter(selected.map(opt => opt.value))}
+        placeholder="Select solutions/sub-solutions..."
+        styles={{ container: base => ({ ...base, minWidth: "200px" }) }}
+      />
 
-      <select
-        value={skillFilter}
-        onChange={e => setSkillFilter(e.target.value)}
-        aria-label="Filter by skill"
-      >
-        <option value="">All Skills</option>
-        {skills.map(opt => (
-          <option key={opt} value={opt}>{opt}</option>
-        ))}
-      </select>
+      <Select
+        isMulti
+        isSearchable
+        options={skillOptions}
+        value={skillOptions.filter(opt => skillFilter.includes(opt.value))}
+        onChange={selected => setSkillFilter(selected.map(opt => opt.value))}
+        placeholder="Select skills/sub-skills..."
+        styles={{ container: base => ({ ...base, minWidth: "200px" }) }}
+      />
     </div>
   );
 }
