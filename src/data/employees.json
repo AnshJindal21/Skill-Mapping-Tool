@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "solution": "Commerce",
+    "subSolution": "Spartacus",
+    "skills": ["React", "JavaScript", "Frontend"]
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "solution": "BTP",
+    "subSolution": "CAP",
+    "skills": ["Node.js", "Express", "MongoDB"]
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "solution": "SuccessFactors",
+    "subSolution": "Employee Central",
+    "skills": ["Java", "Spring Boot"]
+  },
+  {
+    "id": 4,
+    "name": "David Williams",
+    "solution": "S/4 HANA",
+    "subSolution": "Finance",
+    "skills": ["ABAP", "SAPUI5"]
+  },
+  {
+    "id": 5,
+    "name": "Eva Green",
+    "solution": "Commerce",
+    "subSolution": "Hybris",
+    "skills": ["Java", "Microservices"]
+  },
+  {
+    "id": 6,
+    "name": "Frank Miller",
+    "solution": "BTP",
+    "subSolution": "Workflow",
+    "skills": ["Cloud Foundry", "Kubernetes"]
+  },
+  {
+    "id": 7,
+    "name": "Grace Lee",
+    "solution": "Analytics",
+    "subSolution": "SAC",
+    "skills": ["Analytics", "Data Visualization"]
+  },
+  {
+    "id": 8,
+    "name": "Hannah Scott",
+    "solution": "S/4 HANA",
+    "subSolution": "MM",
+    "skills": ["Supply Chain", "Logistics"]
+  },
+  {
+    "id": 9,
+    "name": "Ian Thomas",
+    "solution": "Commerce",
+    "subSolution": "Spartacus",
+    "skills": ["React", "TypeScript"]
+  },
+  {
+    "id": 10,
+    "name": "Jane Foster",
+    "solution": "BTP",
+    "subSolution": "Integration Suite",
+    "skills": ["API", "iFlows"]
+  },
+  {
+    "id": 11,
+    "name": "Kevin Harris",
+    "solution": "SuccessFactors",
+    "subSolution": "Recruitment",
+    "skills": ["HR", "Talent Management"]
+  },
+  {
+    "id": 12,
+    "name": "Laura Adams",
+    "solution": "Analytics",
+    "subSolution": "DataSphere",
+    "skills": ["SQL", "ETL"]
+  },
+  {
+    "id": 13,
+    "name": "Mike Turner",
+    "solution": "S/4 HANA",
+    "subSolution": "SD",
+    "skills": ["Sales", "CRM"]
+  },
+  {
+    "id": 14,
+    "name": "Nina Brooks",
+    "solution": "BTP",
+    "subSolution": "CAP",
+    "skills": ["Node.js", "GraphQL"]
+  },
+  {
+    "id": 15,
+    "name": "Oliver King",
+    "solution": "Commerce",
+    "subSolution": "Hybris",
+    "skills": ["Java", "Spring"]
+  },
+  {
+    "id": 16,
+    "name": "Paula White",
+    "solution": "SuccessFactors",
+    "subSolution": "LMS",
+    "skills": ["Learning Systems", "Training"]
+  },
+  {
+    "id": 17,
+    "name": "Quinn Baker",
+    "solution": "Analytics",
+    "subSolution": "SAC",
+    "skills": ["PowerBI", "Tableau"]
+  },
+  {
+    "id": 18,
+    "name": "Rachel Evans",
+    "solution": "BTP",
+    "subSolution": "Workflow",
+    "skills": ["Cloud Integration", "DevOps"]
+  },
+  {
+    "id": 19,
+    "name": "Sam Wilson",
+    "solution": "S/4 HANA",
+    "subSolution": "Finance",
+    "skills": ["Accounting", "Treasury"]
+  },
+  {
+    "id": 20,
+    "name": "Tina Hall",
+    "solution": "Commerce",
+    "subSolution": "Spartacus",
+    "skills": ["React", "Redux"]
+  }
+]
