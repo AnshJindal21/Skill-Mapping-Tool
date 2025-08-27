@@ -5,44 +5,57 @@ import EmployeeList from "./components/EmployeeList";
 
 export default function App() {
   const [searchTerm, setSearchTerm] = useState("");
-  const [solutionFilter, setSolutionFilter] = useState([]); // array for multiple
-  const [skillFilter, setSkillFilter] = useState([]);       // array for multiple
+  const [solutionFilter, setSolutionFilter] = useState([]);
+  const [skillFilter, setSkillFilter] = useState([]);
 
+  // Combine all unique solutions and subSolutions
   const solutions = useMemo(() => {
-    return Array.from(new Set(employees.map(e => e.solution))).sort();
+    const main = employees.map(e => e.solution).filter(Boolean);
+    const sub = employees.map(e => e.subSolution).filter(Boolean);
+    return Array.from(new Set([...main, ...sub])).sort();
   }, []);
 
+  // Combine all unique skills and subSkills
   const skills = useMemo(() => {
-    const all = employees.flatMap(e => e.skills || []);
-    return Array.from(new Set(all)).sort();
+    const main = employees.flatMap(e => e.skills || []);
+    const sub = employees.flatMap(e => e.subSkills || []);
+    return Array.from(new Set([...main, ...sub])).sort();
   }, []);
 
-const filtered = useMemo(() => {
-  const q = searchTerm.trim().toLowerCase();
+  // Filtering logic
+  const filtered = useMemo(() => {
+    const q = searchTerm.trim().toLowerCase();
+    const solutionFilterLC = solutionFilter.map(f => f.toLowerCase());
+    const skillFilterLC = skillFilter.map(f => f.toLowerCase());
 
-  return employees.filter(e => {
-    const skillList = (e.skills || []).map(s => s.toLowerCase());
-    const subSkillList = (e.subSkills || []).map(s => s.toLowerCase());
-    const allSkills = [...skillList, ...subSkillList];
+    return employees.filter(e => {
+      const name = e.name?.toLowerCase() || "";
 
-    const name = e.name?.toLowerCase() || "";
+      // Combine solution and subSolution for filtering
+      const empSolutions = [
+        e.solution?.toLowerCase(),
+        e.subSolution?.toLowerCase()
+      ].filter(Boolean);
 
-    // Search by subskill or name
-    const matchesText = q
-      ? subSkillList.some(s => s.includes(q)) || name.includes(q)
-      : true;
+      // Combine skills and subSkills for filtering
+      const empSkills = [
+        ...(e.skills || []).map(s => s.toLowerCase()),
+        ...(e.subSkills || []).map(s => s.toLowerCase())
+      ];
 
-    const matchesSolution = solutionFilter.length
-      ? solutionFilter.some(filt => (e.solution?.toLowerCase() === filt.toLowerCase() || (e.subSolutions || []).map(s => s.toLowerCase()).includes(filt.toLowerCase())))
-      : true;
+      const matchesText = q ? name.includes(q) : true;
 
-    const matchesSkill = skillFilter.length
-      ? skillFilter.some(filt => allSkills.includes(filt.toLowerCase()))
-      : true;
+      const matchesSolution = solutionFilterLC.length
+        ? empSolutions.some(sol => solutionFilterLC.includes(sol))
+        : true;
 
-    return matchesText && matchesSolution && matchesSkill;
-  });
-}, [searchTerm, solutionFilter, skillFilter]);
+      const matchesSkill = skillFilterLC.length
+        ? empSkills.some(skill => skillFilterLC.includes(skill))
+        : true;
+
+      return matchesText && matchesSolution && matchesSkill;
+    });
+  }, [searchTerm, solutionFilter, skillFilter]);
 
   return (
     <div className="app-container">

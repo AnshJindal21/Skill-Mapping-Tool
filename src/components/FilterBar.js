@@ -14,7 +14,7 @@ export default function FilterBar({
     <div className="filters" style={{ display: "flex", gap: "1rem", alignItems: "center" }}>
       <input
         type="text"
-        placeholder="Search by name,skill, sub-skill, solution, or sub-solution…"
+        placeholder="Search by name"
         value={searchTerm}
         onChange={e => setSearchTerm(e.target.value)}
         aria-label="Search"
@@ -26,7 +26,7 @@ export default function FilterBar({
         isSearchable
         options={solutionOptions}
         value={solutionOptions.filter(opt => solutionFilter.includes(opt.value))}
-        onChange={selected => setSolutionFilter(selected.map(opt => opt.value))}
+        onChange={selected => setSolutionFilter(selected ? selected.map(opt => opt.value) : [])}
         placeholder="Select solutions/sub-solutions..."
         styles={{ container: base => ({ ...base, minWidth: "200px" }) }}
       />
@@ -36,7 +36,7 @@ export default function FilterBar({
         isSearchable
         options={skillOptions}
         value={skillOptions.filter(opt => skillFilter.includes(opt.value))}
-        onChange={selected => setSkillFilter(selected.map(opt => opt.value))}
+        onChange={selected => setSkillFilter(selected ? selected.map(opt => opt.value) : [])}
         placeholder="Select skills/sub-skills..."
         styles={{ container: base => ({ ...base, minWidth: "200px" }) }}
       />
